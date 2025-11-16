@@ -1,0 +1,7 @@
+config BR2_PACKAGE_HELLOWORLD_EXAMPLE
+	bool "helloworld-example"
+	help
+	  A simple Hello World example program for Raspberry Pi 4.
+
+	  https://example.com/helloworld-example
+
